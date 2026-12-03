@@ -1,7 +1,7 @@
 %define module testoob
 %define name python-%{module}
 %define version 1.15
-%define release 2
+%define release 3
 
 Summary: Advanced Python unit testing framework
 Name: %{name}
@@ -10,7 +10,7 @@ Release: %{release}
 Source0: %{module}-%{version}.tar.bz2
 License: Apache License
 Group: Development/Python
-Url: https://testoob.sourceforge.net
+Url: https://testoob.sourceforge.net/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 BuildArch: noarch
 BuildRequires: python-devel
